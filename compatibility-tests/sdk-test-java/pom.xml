@@ -19,7 +19,7 @@
         <aws.sdk.version>2.55.11</aws.sdk.version>
         <awsjavasdk.version>2.55.11</awsjavasdk.version>
         <jackson.version>2.18.8</jackson.version>
-        <kafka.clients.version>3.9.2</kafka.clients.version>
+        <kafka.clients.version>4.2.2</kafka.clients.version>
         <netty.version>4.1.135.Final</netty.version>
         <wire.version>6.3.0</wire.version>
     </properties>
